@@ -44,14 +44,14 @@ export default defineEventHandler(async (event: H3Event) => {
   console.log("✓ Required fields validation passed");
 
   // Validate description length
-  if (description.length > 500) {
+  if (description.length > 1500) {
     console.log(
-      "ERROR: Description exceeds 500 characters. Length:",
+      "ERROR: Description exceeds 1500 characters. Length:",
       description.length,
     );
     throw createError({
       statusCode: 400,
-      statusMessage: "Description exceeds 500 characters",
+      statusMessage: "Description exceeds 1500 characters",
     });
   }
   console.log("✓ Description length validation passed");

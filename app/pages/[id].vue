@@ -66,11 +66,11 @@
           <textarea
             v-model="newDescription"
             rows="6"
-            maxlength="500"
+            maxlength="1500"
             placeholder="Beschrijf wat je ziet op de afbeelding..."
             required
           ></textarea>
-          <small>{{ newDescription.length }} / 500 characters</small>
+          <small>{{ newDescription.length }} / 1500 characters</small>
         </div>
 
         <div class="conflict-actions">
@@ -99,11 +99,11 @@
             id="description"
             v-model="newDescription"
             rows="6"
-            maxlength="500"
+            maxlength="1500"
             placeholder="Beschrijf wat je ziet op de afbeelding..."
             required
           ></textarea>
-          <small>{{ newDescription.length }} / 500 characters</small>
+          <small>{{ newDescription.length }} / 1500 characters</small>
         </div>
 
         <div v-if="currentDescription" class="current-description">

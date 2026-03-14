@@ -21,7 +21,7 @@ export default defineEventHandler(async (event: H3Event) => {
   }
 
   // Validate description length
-  if (description.length > 500) {
+  if (description.length > 1500) {
     throw createError({
       statusCode: 400,
       statusMessage: "Description exceeds 500 characters",
@@ -34,7 +34,7 @@ export default defineEventHandler(async (event: H3Event) => {
 
   if (!bearerToken) {
     throw createError({
-      statusCode: 500,
+      statusCode: 1500,
       statusMessage: "Mastodon API token not configured",
     });
   }
