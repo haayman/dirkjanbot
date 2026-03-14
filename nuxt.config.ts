@@ -7,4 +7,10 @@ export default defineNuxtConfig({
       process.env.MASTODON_API_BASE || "https://mstdn.social/api/v1",
     mastodonBearerToken: process.env.MASTODON_BEARER_TOKEN || "",
   },
+
+  vite: {
+    server: {
+      allowedHosts: true,
+    },
+  },
 });
